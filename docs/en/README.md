@@ -721,6 +721,7 @@ Humans, through millions of years of evolution, have developed grasp postures th
 ## 🔗 Related Links
 
 -   **[Lumina Embodied AI Community](https://github.com/TianxingChen/Embodied-AI-Guide)** - Embodied AI Learning Guide
+-   **[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)** - Embodied AI index for dexterous hands, grasp simulation, and robot-learning resources
 
 ---
 

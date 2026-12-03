@@ -725,6 +725,7 @@
 ## 🔗 友情链接
 
 - **[Lumina 具身智能社区](https://github.com/TianxingChen/Embodied-AI-Guide)** - 具身智能学习指南
+- **[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)** - 具身智能资源索引，方便查找灵巧手、抓取仿真和机器人学习资源
 
 ---
 
